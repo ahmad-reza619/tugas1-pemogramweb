@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tracking Pengiriman</title>
+    <link rel="stylesheet" href="css/tracking.css">
+</head>
+<body>
+    <div class="header">
+        <h1>Tracking Pengiriman</h1>
+        <button class="back-btn" onclick="goBack()">Kembali</button>
+    </div>
+
+    <div class="container">
+        <div class="search-card">
+            <h2>Lacak Pengiriman Bahan Ajar</h2>
+            <form class="search-form" id="searchForm">
+                <input type="text" id="deliveryOrder" placeholder="Masukkan Nomor Delivery Order" required>
+                <button type="submit">Cari</button>
+            </form>
+            <p class="error-message" id="errorMessage">Nomor Delivery Order tidak ditemukan.</p>
+        </div>
+
+        <div class="result-card" id="resultCard">
+            <div class="result-header">
+                <h3>Nama Mahasiswa</h3>
+                <div class="student-name" id="studentName">-</div>
+            </div>
+
+            <div class="status-section">
+                <h4>Status Pengiriman</h4>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill" style="width: 0%"></div>
+                </div>
+                <div class="status-text">
+                    <span id="statusDescription">-</span>
+                    <span class="status-badge" id="statusBadge">-</span>
+                </div>
+            </div>
+
+            <div class="timeline" id="timeline">
+            </div>
+
+            <table class="details-table">
+                <tr>
+                    <td>Ekspedisi</td>
+                    <td id="ekspedisi">-</td>
+                </tr>
+                <tr>
+                    <td>Tanggal Kirim</td>
+                    <td id="tanggalKirim">-</td>
+                </tr>
+                <tr>
+                    <td>Jenis Paket</td>
+                    <td id="jenisPaket">-</td>
+                </tr>
+                <tr>
+                    <td>Total Pembayaran</td>
+                    <td id="totalPembayaran">-</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/tracking.js"></script>
+</body>
+</html>

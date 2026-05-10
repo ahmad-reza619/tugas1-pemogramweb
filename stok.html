@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informasi Bahan Ajar - Stok</title>
+    <link rel="stylesheet" href="css/stok.css">
+</head>
+<body>
+    <div class="header">
+        <h1>Informasi Bahan Ajar</h1>
+        <button class="back-btn" onclick="goBack()">Kembali</button>
+    </div>
+
+    <div class="container">
+        <div class="action-bar">
+            <h2>Daftar Stok Bahan Ajar</h2>
+            <button class="add-btn" onclick="openModal('addStockModal')">+ Tambah Stok</button>
+        </div>
+
+        <div class="stock-grid" id="stockGrid">
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="addStockModal">
+        <div class="modal">
+            <button class="modal-close" onclick="closeModal('addStockModal')">&times;</button>
+            <h2>Tambah Stok Bahan Ajar</h2>
+            <form id="addStockForm">
+                <input type="hidden" id="editIndex" value="">
+                <div class="form-group">
+                    <label for="kodeLokasi">Kode Lokasi</label>
+                    <input type="text" id="kodeLokasi" placeholder="Contoh: 0JKT01" required>
+                </div>
+                <div class="form-group">
+                    <label for="kodeBarang">Kode Barang</label>
+                    <input type="text" id="kodeBarang" placeholder="Contoh: EKMA4216" required>
+                </div>
+                <div class="form-group">
+                    <label for="namaBarang">Nama Barang</label>
+                    <input type="text" id="namaBarang" placeholder="Contoh: Manajemen Keuangan" required>
+                </div>
+                <div class="form-group">
+                    <label for="jenisBarang">Jenis Barang</label>
+                    <select id="jenisBarang" required>
+                        <option value="BMP">BMP (Bahan Materi Pokok)</option>
+                        <option value="Modul">Modul</option>
+                        <option value="Buku">Buku</option>
+                        <option value="CD">CD</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="edisi">Edisi</label>
+                    <input type="text" id="edisi" placeholder="Contoh: 2" required>
+                </div>
+                <div class="form-group">
+                    <label for="stok">Jumlah Stok</label>
+                    <input type="number" id="stok" placeholder="Contoh: 100" min="0" required>
+                </div>
+                <button type="submit" class="btn-save">Simpan</button>
+                <p class="modal-message" id="modalMessage"></p>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/stok.js"></script>
+</body>
+</html>

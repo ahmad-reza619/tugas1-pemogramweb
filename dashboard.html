@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+    <div class="header">
+        <h1>Dashboard</h1>
+        <div style="display: flex; align-items: center; gap: 20px;">
+            <span class="greeting" id="greeting">Selamat datang</span>
+            <button class="logout-btn" onclick="logout()">Keluar</button>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="menu-grid">
+            <div class="menu-card">
+                <h2>Informasi Bahan Ajar</h2>
+                <button class="menu-button" onclick="navigateTo('stok')">
+                    Lihat Informasi Bahan Ajar
+                </button>
+            </div>
+
+            <div class="menu-card">
+                <h2>Tracking Pengiriman</h2>
+                <button class="menu-button" onclick="navigateTo('tracking')">
+                    Lacak Pengiriman
+                </button>
+            </div>
+
+            <div class="menu-card">
+                <h2>Laporan</h2>
+                <div class="sub-menu">
+                    <button class="menu-button" >
+                        Monitoring Progress DO Bahan Ajar
+                    </button>
+                    <button class="menu-button" >
+                        Rekap Bahan Ajar
+                    </button>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <h2>Histori Transaksi</h2>
+                <button class="menu-button" >
+                    Histori Transaksi Bahan Ajar
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/common.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>
